@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/Danil/Desktop/theoryinfo/lab5/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -o CMakeFiles\\laboratory5.dir\\main.cpp.obj -c C:\\Users\\Danil\\Desktop\\theoryinfo\\lab5\\main.cpp",
+  "file": "C:/Users/Danil/Desktop/theoryinfo/lab5/main.cpp",
+  "output": "C:/Users/Danil/Desktop/theoryinfo/lab5/build/CMakeFiles/laboratory5.dir/main.cpp.obj"
+}
+]

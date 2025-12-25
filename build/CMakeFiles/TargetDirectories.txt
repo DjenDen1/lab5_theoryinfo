@@ -1,0 +1,3 @@
+C:/Users/Danil/Desktop/theoryinfo/lab5/build/CMakeFiles/laboratory5.dir
+C:/Users/Danil/Desktop/theoryinfo/lab5/build/CMakeFiles/edit_cache.dir
+C:/Users/Danil/Desktop/theoryinfo/lab5/build/CMakeFiles/rebuild_cache.dir
